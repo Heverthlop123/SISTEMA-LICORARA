@@ -1,0 +1,356 @@
+/* =====================================
+   LA CAVA REAL - LICORERA
+   Paleta: vino, oro y crema
+===================================== */
+
+:root {
+    --vino: #5b1127;
+    --vino-oscuro: #2a0a14;
+    --oro: #c9a227;
+    --oro-claro: #e6c24a;
+    --crema: #faf5ec;
+    --texto: #33262b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", Arial, Helvetica, sans-serif;
+    background-color: var(--crema);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+    font-family: "Playfair Display", Georgia, serif;
+}
+
+/* =====================================
+   AVISO LEGAL
+===================================== */
+
+.aviso-legal {
+    background-color: #000;
+    color: var(--oro-claro);
+    font-size: 13px;
+    text-align: center;
+    padding: 6px 12px;
+}
+
+/* =====================================
+   MENÚ DE NAVEGACIÓN
+===================================== */
+
+.navbar-empresa {
+    background-color: var(--vino-oscuro);
+    padding: 12px 0;
+    border-bottom: 2px solid var(--oro);
+}
+
+.navbar-empresa .navbar-brand {
+    font-size: 24px;
+    color: var(--oro-claro);
+}
+
+.navbar-empresa .nav-link {
+    color: #fff;
+    margin-left: 10px;
+    transition: color 0.3s;
+}
+
+.navbar-empresa .nav-link:hover,
+.navbar-empresa .nav-link.active {
+    color: var(--oro-claro);
+}
+
+/* =====================================
+   PORTADA PRINCIPAL
+===================================== */
+
+.hero {
+    background: linear-gradient(90deg, rgba(20, 4, 10, 0.85) 0%, rgba(20, 4, 10, 0.35) 70%),
+                url("../img/hero.svg");
+    background-size: cover;
+    background-position: center right;
+    color: white;
+    padding: 130px 20px;
+}
+
+.hero-texto {
+    max-width: 620px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.etiqueta {
+    display: inline-block;
+    color: var(--oro-claro);
+    border: 1px solid var(--oro);
+    border-radius: 20px;
+    padding: 3px 14px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+/* =====================================
+   BOTONES
+===================================== */
+
+.btn-principal {
+    background-color: var(--oro);
+    color: var(--vino-oscuro);
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.btn-principal:hover {
+    background-color: var(--oro-claro);
+    color: var(--vino-oscuro);
+}
+
+.btn-contorno {
+    border: 2px solid var(--oro-claro);
+    color: var(--oro-claro);
+    padding: 8px 22px;
+    border-radius: 6px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.btn-contorno:hover {
+    background-color: var(--oro-claro);
+    color: var(--vino-oscuro);
+}
+
+/* =====================================
+   TÍTULOS DE LAS PÁGINAS
+===================================== */
+
+.titulo-pagina {
+    background: linear-gradient(135deg, var(--vino-oscuro), var(--vino));
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.titulo-pagina h1 {
+    color: var(--oro-claro);
+    font-size: 38px;
+    font-weight: 700;
+}
+
+.titulo-pagina p {
+    color: #f1e6d6;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* =====================================
+   SECCIONES
+===================================== */
+
+.seccion {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.seccion h2 {
+    color: var(--vino);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.seccion p {
+    font-size: 16px;
+}
+
+.texto-centrado {
+    max-width: 720px;
+}
+
+.franja {
+    background-color: var(--vino-oscuro);
+    color: #f1e6d6;
+    padding: 60px 0;
+}
+
+.franja h2,
+.franja h3 {
+    color: var(--oro-claro);
+}
+
+.franja h3 {
+    font-size: 22px;
+}
+
+.icono {
+    font-size: 40px;
+    margin-bottom: 8px;
+}
+
+.nota {
+    background-color: #f3e7c8;
+    border-left: 4px solid var(--oro);
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* =====================================
+   TARJETAS
+===================================== */
+
+.tarjeta {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+.tarjeta .card-title {
+    color: var(--vino);
+    font-weight: 700;
+    font-size: 22px;
+}
+
+.imagen-tarjeta {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+/* =====================================
+   INFORMACIÓN DE NOSOTROS
+===================================== */
+
+.tarjeta-informacion {
+    background-color: #f3e7c8;
+    border-left: 5px solid var(--vino);
+    border-radius: 8px;
+    padding: 25px;
+    height: 100%;
+}
+
+.tarjeta-informacion h3 {
+    color: var(--vino);
+    margin-bottom: 15px;
+}
+
+.imagen-redondeada {
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    width: 100%;
+}
+
+/* =====================================
+   GALERÍA
+===================================== */
+
+.imagen-galeria {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+/* =====================================
+   FORMULARIO
+===================================== */
+
+.form-control,
+.form-select {
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--oro);
+    box-shadow: 0 0 5px rgba(201, 162, 39, 0.5);
+}
+
+/* =====================================
+   PIE DE PÁGINA
+===================================== */
+
+.pie-pagina {
+    background-color: var(--vino-oscuro);
+    color: #e9dcc9;
+    padding: 45px 10px 25px;
+    margin-top: 0;
+}
+
+.pie-pagina h4,
+.pie-pagina h5 {
+    color: var(--oro-claro);
+}
+
+.pie-pagina h4 {
+    font-size: 22px;
+}
+
+.pie-pagina h5 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.pie-pagina hr {
+    border-color: rgba(255, 255, 255, 0.25);
+    margin: 25px 0 15px;
+}
+
+/* =====================================
+   DISEÑO RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 80px 15px;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .titulo-pagina h1 {
+        font-size: 30px;
+    }
+
+    .seccion {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .navbar-empresa .nav-link {
+        margin-left: 0;
+        padding: 8px 0;
+    }
+}
