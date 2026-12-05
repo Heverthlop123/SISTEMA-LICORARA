@@ -1,0 +1,80 @@
+# =============================================================================
+# SISTEMA-LICORARA - Archivo de exclusiones Git (.gitignore)
+# =============================================================================
+
+# Variables de entorno y credenciales (Seguridad - RNF-01)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+secrets/
+
+# Respaldos locales y volcados de base de datos (PostgreSQL / otros)
+*.dump
+*.backup
+*.bak
+*.sql.gz
+*.sql.bz2
+database/backups/
+database/tmp/
+database/local_*.sql
+*.sqlite
+*.sqlite3
+*.db
+
+# Archivos del sistema operativo
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editores e IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
+
+# Dependencias y compilados - Node.js / TypeScript
+node_modules/
+dist/
+build/
+.next/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Entornos virtuales y caché - Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Compilados - Java / Maven / Gradle / .NET
+target/
+.gradle/
+bin/
+obj/
+
+# Registros (logs) y reportes de pruebas/cobertura
+logs/
+*.log
+coverage/
+.nyc_output/
+tmp/
+temp/
